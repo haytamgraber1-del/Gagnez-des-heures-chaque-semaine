@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NomDuSaaS, landing page</title>
+<meta name="claude:search" content="Modèle de landing page pour un SaaS, en français. On y parcourt l’accroche, les fonctionnalités, les tarifs et l’appel à l’action. Style épuré, accent indigo.">
+<style>
+:root{--bg:#fafaff;--card:#fff;--tx:#17162b;--mut:#55536e;--line:#e4e2f2;--ac:#4f46e5;--on:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0e1a;--card:#191829;--tx:#f1f0fa;--mut:#b3b1cc;--line:#2e2c47;--ac:#a5a0ff;--on:#12112a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f0e1a;--card:#191829;--tx:#f1f0fa;--mut:#b3b1cc;--line:#2e2c47;--ac:#a5a0ff;--on:#12112a;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,sans-serif}
+main,nav,footer{max-width:1040px;margin:auto;padding:16px 20px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+a{color:var(--ac)}
+.b{display:inline-block;background:var(--ac);color:var(--on);padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}
+header{text-align:center;padding:72px 0}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;margin:0 0 16px;text-wrap:balance}
+h2{text-align:center;margin:56px 0 24px}
+p{color:var(--mut)}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.c h3{margin:0}.p{font-size:2rem;font-weight:700;color:var(--tx)}
+.star{border:2px solid var(--ac)}
+footer{text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<nav><strong>NomDuSaaS</strong><a class="b" href="#tarifs">Essayer</a></nav>
+<main>
+<header>
+<h1>Gagnez des heures chaque semaine</h1>
+<p>NomDuSaaS automatise vos tâches répétitives pour que votre équipe se concentre sur l’essentiel.</p>
+<a class="b" href="#tarifs">Commencer gratuitement</a>
+</header>
+<h2>Fonctionnalités</h2>
+<div class="g">
+<div class="c"><h3>Automatisation</h3><p>Créez des flux de travail en quelques minutes, sans code.</p></div>
+<div class="c"><h3>Tableau de bord</h3><p>Suivez l’avancement de votre équipe en un coup d’œil.</p></div>
+<div class="c"><h3>Intégrations</h3><p>Connectez les outils que vous utilisez déjà.</p></div>
+</div>
+<h2 id="tarifs">Tarifs</h2>
+<div class="g">
+<div class="c"><h3>Gratuit</h3><p class="p">0 CHF</p><p>1 utilisateur, fonctions de base.</p></div>
+<div class="c star"><h3>Pro</h3><p class="p">19 CHF/mois</p><p>Automatisations illimitées et intégrations.</p></div>
+<div class="c"><h3>Équipe</h3><p class="p">49 CHF/mois</p><p>Rôles, collaboration et support prioritaire.</p></div>
+</div>
+<h2>Prêt à commencer ?</h2>
+<p style="text-align:center"><a class="b" href="mailto:contact@example.com">Nous contacter</a></p>
+</main>
+<footer>© 2027 NomDuSaaS</footer>
+</body>
+</html>
